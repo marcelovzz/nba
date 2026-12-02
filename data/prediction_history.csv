@@ -209,3 +209,14 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910073,2026-12-01,Phoenix Suns,LA Clippers,PHX,LAC,117.48,110.61,6.88,228.09,evaluated,94.0,104.0,-10.0,198.0,-16.88,-30.09,2026-12-02T07:45:30Z
 401910075,2026-12-01,Golden State Warriors,Utah Jazz,GSW,UTA,115.94,110.09,5.85,226.02,evaluated,110.0,114.0,-4.0,224.0,-9.85,-2.02,2026-12-02T07:45:30Z
 401910074,2026-12-01,Portland Trail Blazers,Minnesota Timberwolves,POR,MIN,110.5,111.46,-0.96,221.96,evaluated,104.0,113.0,-9.0,217.0,-8.04,-4.96,2026-12-02T07:45:30Z
+401910076,2026-12-02,Detroit Pistons,Memphis Grizzlies,DET,MEM,111.42,117.01,-5.58,228.43,pending,,,,,,,
+401910077,2026-12-02,Philadelphia 76ers,Denver Nuggets,PHI,DEN,115.03,114.98,0.05,230.02,pending,,,,,,,
+401910078,2026-12-02,Boston Celtics,Charlotte Hornets,BOS,CHA,122.85,107.24,15.62,230.09,pending,,,,,,,
+401910079,2026-12-02,Dallas Mavericks,Orlando Magic,DAL,ORL,117.71,110.17,7.53,227.88,pending,,,,,,,
+401910080,2026-12-02,Milwaukee Bucks,New York Knicks,MIL,NYK,113.9,117.92,-4.02,231.82,pending,,,,,,,
+401910081,2026-12-02,New Orleans Pelicans,Los Angeles Lakers,NOP,LAL,110.55,117.63,-7.08,228.18,pending,,,,,,,
+401910082,2026-12-02,Oklahoma City Thunder,Brooklyn Nets,OKC,BKN,121.84,107.67,14.17,229.52,pending,,,,,,,
+401910085,2026-12-02,Atlanta Hawks,Indiana Pacers,ATL,IND,121.98,118.26,3.72,240.24,pending,,,,,,,
+401910088,2026-12-02,San Antonio Spurs,Toronto Raptors,SAS,TOR,119.1,110.37,8.73,229.46,pending,,,,,,,
+401910083,2026-12-02,Phoenix Suns,Sacramento Kings,PHX,SAC,119.99,112.01,7.98,232.0,pending,,,,,,,
+401910084,2026-12-02,LA Clippers,Minnesota Timberwolves,LAC,MIN,109.63,113.38,-3.75,223.01,pending,,,,,,,
