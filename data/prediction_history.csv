@@ -201,11 +201,11 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910065,2026-11-30,Dallas Mavericks,Boston Celtics,DAL,BOS,119.79,121.65,-1.86,241.44,pending,,,,,,,
 401910066,2026-11-30,Milwaukee Bucks,San Antonio Spurs,MIL,SAS,115.24,117.53,-2.28,232.77,pending,,,,,,,
 401910067,2026-11-30,Sacramento Kings,New Orleans Pelicans,SAC,NOP,116.28,109.17,7.11,225.46,pending,,,,,,,
-401910068,2026-12-01,Cleveland Cavaliers,Indiana Pacers,CLE,IND,122.91,118.16,4.75,241.06,pending,,,,,,,
-401910069,2026-12-01,Philadelphia 76ers,Memphis Grizzlies,PHI,MEM,116.71,116.75,-0.04,233.46,pending,,,,,,,
-401910070,2026-12-01,Miami Heat,Atlanta Hawks,MIA,ATL,115.86,113.71,2.14,229.57,pending,,,,,,,
-401910071,2026-12-01,Chicago Bulls,New York Knicks,CHI,NYK,113.26,117.56,-4.31,230.82,pending,,,,,,,
-401910072,2026-12-01,Houston Rockets,Toronto Raptors,HOU,TOR,119.04,109.07,9.97,228.11,pending,,,,,,,
-401910073,2026-12-01,Phoenix Suns,LA Clippers,PHX,LAC,117.48,110.61,6.88,228.09,pending,,,,,,,
-401910075,2026-12-01,Golden State Warriors,Utah Jazz,GSW,UTA,115.94,110.09,5.85,226.02,pending,,,,,,,
-401910074,2026-12-01,Portland Trail Blazers,Minnesota Timberwolves,POR,MIN,110.5,111.46,-0.96,221.96,pending,,,,,,,
+401910068,2026-12-01,Cleveland Cavaliers,Indiana Pacers,CLE,IND,122.91,118.16,4.75,241.06,evaluated,107.0,124.0,-17.0,231.0,-21.75,-10.06,2026-12-02T07:45:30Z
+401910069,2026-12-01,Philadelphia 76ers,Memphis Grizzlies,PHI,MEM,116.71,116.75,-0.04,233.46,evaluated,103.0,97.0,6.0,200.0,6.04,-33.46,2026-12-02T07:45:30Z
+401910070,2026-12-01,Miami Heat,Atlanta Hawks,MIA,ATL,115.86,113.71,2.14,229.57,evaluated,105.0,100.0,5.0,205.0,2.86,-24.57,2026-12-02T07:45:30Z
+401910071,2026-12-01,Chicago Bulls,New York Knicks,CHI,NYK,113.26,117.56,-4.31,230.82,evaluated,123.0,117.0,6.0,240.0,10.31,9.18,2026-12-02T07:45:30Z
+401910072,2026-12-01,Houston Rockets,Toronto Raptors,HOU,TOR,119.04,109.07,9.97,228.11,evaluated,119.0,114.0,5.0,233.0,-4.97,4.89,2026-12-02T07:45:30Z
+401910073,2026-12-01,Phoenix Suns,LA Clippers,PHX,LAC,117.48,110.61,6.88,228.09,evaluated,94.0,104.0,-10.0,198.0,-16.88,-30.09,2026-12-02T07:45:30Z
+401910075,2026-12-01,Golden State Warriors,Utah Jazz,GSW,UTA,115.94,110.09,5.85,226.02,evaluated,110.0,114.0,-4.0,224.0,-9.85,-2.02,2026-12-02T07:45:30Z
+401910074,2026-12-01,Portland Trail Blazers,Minnesota Timberwolves,POR,MIN,110.5,111.46,-0.96,221.96,evaluated,104.0,113.0,-9.0,217.0,-8.04,-4.96,2026-12-02T07:45:30Z
