@@ -220,8 +220,8 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910088,2026-12-02,San Antonio Spurs,Toronto Raptors,SAS,TOR,119.1,110.37,8.73,229.46,evaluated,120.0,109.0,11.0,229.0,2.27,-0.46,2026-12-03T12:25:27Z
 401910083,2026-12-02,Phoenix Suns,Sacramento Kings,PHX,SAC,119.99,112.01,7.98,232.0,evaluated,116.0,101.0,15.0,217.0,7.02,-15.0,2026-12-03T12:25:27Z
 401910084,2026-12-02,LA Clippers,Minnesota Timberwolves,LAC,MIN,109.63,113.38,-3.75,223.01,evaluated,122.0,124.0,-2.0,246.0,1.75,22.99,2026-12-03T12:25:27Z
-401910086,2026-12-03,Miami Heat,Washington Wizards,MIA,WAS,117.73,103.77,13.96,221.5,pending,,,,,,,
-401910087,2026-12-03,Chicago Bulls,Cleveland Cavaliers,CHI,CLE,117.56,118.52,-0.96,236.08,pending,,,,,,,
-401910089,2026-12-03,Portland Trail Blazers,Utah Jazz,POR,UTA,114.82,107.66,7.16,222.47,pending,,,,,,,
+401910086,2026-12-03,Miami Heat,Washington Wizards,MIA,WAS,117.73,103.77,13.96,221.5,evaluated,125.0,121.0,4.0,246.0,-9.96,24.5,2026-12-04T18:52:08Z
+401910087,2026-12-03,Chicago Bulls,Cleveland Cavaliers,CHI,CLE,117.56,118.52,-0.96,236.08,evaluated,104.0,116.0,-12.0,220.0,-11.04,-16.08,2026-12-04T18:52:08Z
+401910089,2026-12-03,Portland Trail Blazers,Utah Jazz,POR,UTA,114.82,107.66,7.16,222.47,evaluated,118.0,109.0,9.0,227.0,1.84,4.53,2026-12-04T18:52:08Z
 401909450,2026-12-04,Atlanta Hawks,Philadelphia 76ers,ATL,PHI,117.96,115.56,2.39,233.52,pending,,,,,,,
 401909451,2026-12-04,Dallas Mavericks,San Antonio Spurs,DAL,SAS,119.37,117.48,1.89,236.85,pending,,,,,,,
