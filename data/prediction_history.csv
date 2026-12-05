@@ -225,3 +225,5 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910089,2026-12-03,Portland Trail Blazers,Utah Jazz,POR,UTA,114.82,107.66,7.16,222.47,evaluated,118.0,109.0,9.0,227.0,1.84,4.53,2026-12-04T18:52:08Z
 401909450,2026-12-04,Atlanta Hawks,Philadelphia 76ers,ATL,PHI,117.96,115.56,2.39,233.52,pending,,,,,,,
 401909451,2026-12-04,Dallas Mavericks,San Antonio Spurs,DAL,SAS,119.37,117.48,1.89,236.85,pending,,,,,,,
+401909452,2026-12-05,Detroit Pistons,Boston Celtics,DET,BOS,110.67,119.17,-8.5,229.83,pending,,,,,,,
+401909453,2026-12-05,Portland Trail Blazers,Memphis Grizzlies,POR,MEM,114.74,114.79,-0.05,229.53,pending,,,,,,,
