@@ -234,3 +234,7 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401937100,2026-12-06,Minnesota Timberwolves,LA Clippers,MIN,LAC,115.96,107.13,8.83,223.09,pending,,,,,,,
 401937101,2026-12-06,Oklahoma City Thunder,Los Angeles Lakers,OKC,LAL,120.81,118.13,2.68,238.94,pending,,,,,,,
 401937102,2026-12-06,Denver Nuggets,Sacramento Kings,DEN,SAC,121.6,110.95,10.65,232.56,pending,,,,,,,
+401937103,2026-12-07,Indiana Pacers,Miami Heat,IND,MIA,118.3,114.71,3.59,233.0,pending,,,,,,,
+401937104,2026-12-07,Toronto Raptors,Charlotte Hornets,TOR,CHA,114.15,109.0,5.14,223.15,pending,,,,,,,
+401937105,2026-12-07,Chicago Bulls,Brooklyn Nets,CHI,BKN,115.64,108.28,7.35,223.92,pending,,,,,,,
+401937106,2026-12-07,New Orleans Pelicans,Golden State Warriors,NOP,GSW,111.82,113.51,-1.69,225.33,pending,,,,,,,
