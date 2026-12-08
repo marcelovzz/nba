@@ -234,9 +234,9 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401937100,2026-12-06,Minnesota Timberwolves,LA Clippers,MIN,LAC,115.96,107.13,8.83,223.09,evaluated,105.0,104.0,1.0,209.0,-7.83,-14.09,2026-12-07T23:42:14Z
 401937101,2026-12-06,Oklahoma City Thunder,Los Angeles Lakers,OKC,LAL,120.81,118.13,2.68,238.94,evaluated,113.0,117.0,-4.0,230.0,-6.68,-8.94,2026-12-07T23:42:14Z
 401937102,2026-12-06,Denver Nuggets,Sacramento Kings,DEN,SAC,121.6,110.95,10.65,232.56,evaluated,115.0,102.0,13.0,217.0,2.35,-15.56,2026-12-07T23:42:14Z
-401937103,2026-12-07,Indiana Pacers,Miami Heat,IND,MIA,118.3,114.71,3.59,233.0,pending,,,,,,,
-401937104,2026-12-07,Toronto Raptors,Charlotte Hornets,TOR,CHA,114.15,109.0,5.14,223.15,pending,,,,,,,
-401937105,2026-12-07,Chicago Bulls,Brooklyn Nets,CHI,BKN,115.64,108.28,7.35,223.92,pending,,,,,,,
-401937106,2026-12-07,New Orleans Pelicans,Golden State Warriors,NOP,GSW,111.82,113.51,-1.69,225.33,pending,,,,,,,
+401937103,2026-12-07,Indiana Pacers,Miami Heat,IND,MIA,118.3,114.71,3.59,233.0,evaluated,138.0,110.0,28.0,248.0,24.41,15.0,2026-12-08T21:50:33Z
+401937104,2026-12-07,Toronto Raptors,Charlotte Hornets,TOR,CHA,114.15,109.0,5.14,223.15,evaluated,117.0,111.0,6.0,228.0,0.86,4.85,2026-12-08T21:50:33Z
+401937105,2026-12-07,Chicago Bulls,Brooklyn Nets,CHI,BKN,115.64,108.28,7.35,223.92,evaluated,91.0,118.0,-27.0,209.0,-34.35,-14.92,2026-12-08T21:50:33Z
+401937106,2026-12-07,New Orleans Pelicans,Golden State Warriors,NOP,GSW,111.82,113.51,-1.69,225.33,evaluated,119.0,120.0,-1.0,239.0,0.69,13.67,2026-12-08T21:50:33Z
 401937079,2026-12-08,Atlanta Hawks,Boston Celtics,ATL,BOS,118.82,121.04,-2.22,239.86,pending,,,,,,,
 401937080,2026-12-08,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,118.46,117.17,1.29,235.63,pending,,,,,,,
