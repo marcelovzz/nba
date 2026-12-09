@@ -240,3 +240,9 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401937106,2026-12-07,New Orleans Pelicans,Golden State Warriors,NOP,GSW,111.82,113.51,-1.69,225.33,evaluated,119.0,120.0,-1.0,239.0,0.69,13.67,2026-12-08T21:50:33Z
 401937079,2026-12-08,Atlanta Hawks,Boston Celtics,ATL,BOS,118.82,121.04,-2.22,239.86,pending,,,,,,,
 401937080,2026-12-08,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,118.46,117.17,1.29,235.63,pending,,,,,,,
+20261209_DET_BOS,2026-12-09,Boston Celtics,Detroit Pistons,BOS,DET,121.72,107.96,13.76,229.68,pending,,,,,,,
+20261209_NYK_MIA,2026-12-09,Miami Heat,New York Knicks,MIA,NYK,112.34,111.84,0.5,224.17,pending,,,,,,,
+20261209_DAL_DEN,2026-12-09,Denver Nuggets,Dallas Mavericks,DEN,DAL,119.75,116.88,2.86,236.63,pending,,,,,,,
+20261209_GSW_LAL,2026-12-09,Los Angeles Lakers,Golden State Warriors,LAL,GSW,120.84,114.54,6.3,235.38,pending,,,,,,,
+20261209_MIN_OKC,2026-12-09,Oklahoma City Thunder,Minnesota Timberwolves,OKC,MIN,116.26,115.04,1.22,231.3,pending,,,,,,,
+20261209_PHI_CLE,2026-12-09,Cleveland Cavaliers,Philadelphia 76ers,CLE,PHI,118.45,116.19,2.26,234.64,pending,,,,,,,
