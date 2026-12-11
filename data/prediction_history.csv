@@ -246,12 +246,12 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 20261209_GSW_LAL,2026-12-09,Los Angeles Lakers,Golden State Warriors,LAL,GSW,120.84,114.54,6.3,235.38,pending,,,,,,,
 20261209_MIN_OKC,2026-12-09,Oklahoma City Thunder,Minnesota Timberwolves,OKC,MIN,116.26,115.04,1.22,231.3,pending,,,,,,,
 20261209_PHI_CLE,2026-12-09,Cleveland Cavaliers,Philadelphia 76ers,CLE,PHI,118.45,116.19,2.26,234.64,pending,,,,,,,
-401937107,2026-12-10,Charlotte Hornets,New York Knicks,CHA,NYK,110.42,115.98,-5.56,226.4,pending,,,,,,,
-401937108,2026-12-10,Orlando Magic,Chicago Bulls,ORL,CHI,114.33,108.16,6.17,222.49,pending,,,,,,,
-401937109,2026-12-10,Washington Wizards,Indiana Pacers,WAS,IND,112.91,122.98,-10.07,235.9,pending,,,,,,,
-401938680,2026-12-10,Philadelphia 76ers,Detroit Pistons,PHI,DET,116.0,107.49,8.52,223.49,pending,,,,,,,
+401937107,2026-12-10,Charlotte Hornets,New York Knicks,CHA,NYK,110.42,115.98,-5.56,226.4,evaluated,103.0,114.0,-11.0,217.0,-5.44,-9.4,2026-12-11T03:09:34Z
+401937108,2026-12-10,Orlando Magic,Chicago Bulls,ORL,CHI,114.33,108.16,6.17,222.49,evaluated,101.0,106.0,-5.0,207.0,-11.17,-15.49,2026-12-11T03:09:34Z
+401937109,2026-12-10,Washington Wizards,Indiana Pacers,WAS,IND,112.91,122.98,-10.07,235.9,evaluated,106.0,105.0,1.0,211.0,11.07,-24.9,2026-12-11T03:09:34Z
+401938680,2026-12-10,Philadelphia 76ers,Detroit Pistons,PHI,DET,116.0,107.49,8.52,223.49,evaluated,93.0,110.0,-17.0,203.0,-25.52,-20.49,2026-12-11T03:09:34Z
 401937110,2026-12-10,Brooklyn Nets,New Orleans Pelicans,BKN,NOP,112.35,108.43,3.91,220.78,pending,,,,,,,
-401937111,2026-12-10,Miami Heat,Cleveland Cavaliers,MIA,CLE,115.89,114.03,1.86,229.91,pending,,,,,,,
+401937111,2026-12-10,Miami Heat,Cleveland Cavaliers,MIA,CLE,115.89,114.03,1.86,229.91,evaluated,139.0,89.0,50.0,228.0,48.14,-1.91,2026-12-11T03:09:34Z
 401937112,2026-12-10,Milwaukee Bucks,Toronto Raptors,MIL,TOR,116.03,113.73,2.31,229.76,pending,,,,,,,
 401938765,2026-12-10,Dallas Mavericks,Portland Trail Blazers,DAL,POR,118.66,112.67,6.0,231.33,pending,,,,,,,
 401937113,2026-12-10,Phoenix Suns,Oklahoma City Thunder,PHX,OKC,118.68,117.99,0.7,236.67,pending,,,,,,,
