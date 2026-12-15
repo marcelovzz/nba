@@ -274,14 +274,14 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910101,2026-12-13,Chicago Bulls,Houston Rockets,CHI,HOU,112.54,117.7,-5.16,230.24,evaluated,115.0,107.0,8.0,222.0,13.16,-8.24,2026-12-14T01:40:07Z
 401910102,2026-12-13,San Antonio Spurs,LA Clippers,SAS,LAC,118.59,110.16,8.43,228.75,evaluated,111.0,106.0,5.0,217.0,-3.43,-11.75,2026-12-14T23:32:39Z
 401910103,2026-12-13,Sacramento Kings,New Orleans Pelicans,SAC,NOP,115.68,111.93,3.75,227.6,pending,,,,,,,
-401910104,2026-12-14,Charlotte Hornets,Toronto Raptors,CHA,TOR,111.13,111.97,-0.84,223.11,pending,,,,,,,
-401910105,2026-12-14,Detroit Pistons,Brooklyn Nets,DET,BKN,111.39,107.44,3.95,218.83,pending,,,,,,,
-401910106,2026-12-14,Orlando Magic,Philadelphia 76ers,ORL,PHI,110.64,110.07,0.57,220.71,pending,,,,,,,
-401910107,2026-12-14,Boston Celtics,Washington Wizards,BOS,WAS,123.83,108.08,15.75,231.91,pending,,,,,,,
-401910108,2026-12-14,Chicago Bulls,Miami Heat,CHI,MIA,111.19,114.04,-2.85,225.23,pending,,,,,,,
-401910109,2026-12-14,Dallas Mavericks,Milwaukee Bucks,DAL,MIL,121.17,112.76,8.41,233.93,pending,,,,,,,
-401910110,2026-12-14,Memphis Grizzlies,Golden State Warriors,MEM,GSW,122.46,114.56,7.9,237.02,pending,,,,,,,
-401910111,2026-12-14,Houston Rockets,New York Knicks,HOU,NYK,115.53,112.88,2.65,228.4,pending,,,,,,,
-401910112,2026-12-14,Phoenix Suns,Atlanta Hawks,PHX,ATL,118.75,117.2,1.55,235.95,pending,,,,,,,
-401910113,2026-12-14,Utah Jazz,Minnesota Timberwolves,UTA,MIN,110.31,113.42,-3.11,223.73,pending,,,,,,,
-401910114,2026-12-14,Los Angeles Lakers,New Orleans Pelicans,LAL,NOP,120.53,109.37,11.16,229.91,pending,,,,,,,
+401910104,2026-12-14,Charlotte Hornets,Toronto Raptors,CHA,TOR,111.13,111.97,-0.84,223.11,evaluated,110.0,99.0,11.0,209.0,11.84,-14.11,2026-12-15T07:28:54Z
+401910105,2026-12-14,Detroit Pistons,Brooklyn Nets,DET,BKN,111.39,107.44,3.95,218.83,evaluated,106.0,108.0,-2.0,214.0,-5.95,-4.83,2026-12-15T07:28:54Z
+401910106,2026-12-14,Orlando Magic,Philadelphia 76ers,ORL,PHI,110.64,110.07,0.57,220.71,evaluated,133.0,101.0,32.0,234.0,31.43,13.29,2026-12-15T07:28:54Z
+401910107,2026-12-14,Boston Celtics,Washington Wizards,BOS,WAS,123.83,108.08,15.75,231.91,evaluated,134.0,103.0,31.0,237.0,15.25,5.09,2026-12-15T07:28:54Z
+401910108,2026-12-14,Chicago Bulls,Miami Heat,CHI,MIA,111.19,114.04,-2.85,225.23,evaluated,120.0,125.0,-5.0,245.0,-2.15,19.77,2026-12-15T07:28:54Z
+401910109,2026-12-14,Dallas Mavericks,Milwaukee Bucks,DAL,MIL,121.17,112.76,8.41,233.93,evaluated,119.0,104.0,15.0,223.0,6.59,-10.93,2026-12-15T07:28:54Z
+401910110,2026-12-14,Memphis Grizzlies,Golden State Warriors,MEM,GSW,122.46,114.56,7.9,237.02,evaluated,135.0,129.0,6.0,264.0,-1.9,26.98,2026-12-15T07:28:54Z
+401910111,2026-12-14,Houston Rockets,New York Knicks,HOU,NYK,115.53,112.88,2.65,228.4,evaluated,107.0,113.0,-6.0,220.0,-8.65,-8.4,2026-12-15T07:28:54Z
+401910112,2026-12-14,Phoenix Suns,Atlanta Hawks,PHX,ATL,118.75,117.2,1.55,235.95,evaluated,124.0,106.0,18.0,230.0,16.45,-5.95,2026-12-15T07:28:54Z
+401910113,2026-12-14,Utah Jazz,Minnesota Timberwolves,UTA,MIN,110.31,113.42,-3.11,223.73,evaluated,115.0,119.0,-4.0,234.0,-0.89,10.27,2026-12-15T07:28:54Z
+401910114,2026-12-14,Los Angeles Lakers,New Orleans Pelicans,LAL,NOP,120.53,109.37,11.16,229.91,evaluated,111.0,103.0,8.0,214.0,-3.16,-15.91,2026-12-15T07:28:54Z
