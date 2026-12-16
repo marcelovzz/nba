@@ -1,7 +1,7 @@
 {
   "meta": {
     "k_factor": 0.06,
-    "updated_at": "2026-12-16T19:50:41Z",
+    "updated_at": "2026-12-16T23:37:06Z",
     "description": "Estado autocalibrado de Net Ratings NBA (Feedback Loop Elo/Bayesiano K=0.06)",
     "last_calibrated_date": "2026-12-15"
   },
