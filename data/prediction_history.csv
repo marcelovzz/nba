@@ -289,8 +289,8 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910116,2026-12-15,Portland Trail Blazers,Denver Nuggets,POR,DEN,112.68,113.97,-1.29,226.66,evaluated,111.0,120.0,-9.0,231.0,-7.71,4.34,2026-12-16T19:50:41Z
 401910117,2026-12-16,Boston Celtics,Washington Wizards,BOS,WAS,124.58,106.77,17.81,231.35,pending,,,,,,,
 401910118,2026-12-16,Charlotte Hornets,LA Clippers,CHA,LAC,110.63,111.89,-1.26,222.52,pending,,,,,,,
-401910119,2026-12-16,Detroit Pistons,Phoenix Suns,DET,PHX,111.58,114.24,-2.66,225.82,pending,,,,,,,
-401910120,2026-12-16,Indiana Pacers,Golden State Warriors,IND,GSW,124.0,116.58,7.42,240.58,pending,,,,,,,
+401910119,2026-12-16,Detroit Pistons,Phoenix Suns,DET,PHX,111.99,114.09,-2.1,226.08,pending,,,,,,,
+401910120,2026-12-16,Indiana Pacers,Golden State Warriors,IND,GSW,123.12,114.13,8.99,237.25,pending,,,,,,,
 401910121,2026-12-16,Orlando Magic,Cleveland Cavaliers,ORL,CLE,114.74,111.62,3.13,226.36,pending,,,,,,,
 401910122,2026-12-16,Brooklyn Nets,Dallas Mavericks,BKN,DAL,112.58,118.33,-5.75,230.91,pending,,,,,,,
 401910123,2026-12-16,Toronto Raptors,San Antonio Spurs,TOR,SAS,112.63,117.07,-4.44,229.7,pending,,,,,,,
