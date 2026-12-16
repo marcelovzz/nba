@@ -285,5 +285,5 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910112,2026-12-14,Phoenix Suns,Atlanta Hawks,PHX,ATL,118.75,117.2,1.55,235.95,evaluated,124.0,106.0,18.0,230.0,16.45,-5.95,2026-12-15T07:28:54Z
 401910113,2026-12-14,Utah Jazz,Minnesota Timberwolves,UTA,MIN,110.31,113.42,-3.11,223.73,evaluated,115.0,119.0,-4.0,234.0,-0.89,10.27,2026-12-15T07:28:54Z
 401910114,2026-12-14,Los Angeles Lakers,New Orleans Pelicans,LAL,NOP,120.53,109.37,11.16,229.91,evaluated,111.0,103.0,8.0,214.0,-3.16,-15.91,2026-12-15T07:28:54Z
-401910115,2026-12-15,Cleveland Cavaliers,San Antonio Spurs,CLE,SAS,116.85,118.85,-2.0,235.7,pending,,,,,,,
+401910115,2026-12-15,Cleveland Cavaliers,San Antonio Spurs,CLE,SAS,116.85,118.85,-2.0,235.7,evaluated,113.0,117.0,-4.0,230.0,-2.0,-5.7,2026-12-16T04:42:19Z
 401910116,2026-12-15,Portland Trail Blazers,Denver Nuggets,POR,DEN,112.68,113.97,-1.29,226.66,pending,,,,,,,
