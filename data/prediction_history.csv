@@ -300,3 +300,6 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910127,2026-12-16,Oklahoma City Thunder,Sacramento Kings,OKC,SAC,123.71,112.44,11.28,236.15,pending,,,,,,,
 401910128,2026-12-16,Houston Rockets,Milwaukee Bucks,HOU,MIL,120.8,110.0,10.79,230.8,pending,,,,,,,
 401910129,2026-12-16,Minnesota Timberwolves,Los Angeles Lakers,MIN,LAL,116.18,112.79,3.39,228.97,pending,,,,,,,
+401910130,2026-12-17,Indiana Pacers,Portland Trail Blazers,IND,POR,120.73,113.18,7.54,233.91,pending,,,,,,,
+401910131,2026-12-17,Philadelphia 76ers,Dallas Mavericks,PHI,DAL,116.46,118.46,-2.0,234.92,pending,,,,,,,
+401910132,2026-12-17,Denver Nuggets,Atlanta Hawks,DEN,ATL,120.5,115.34,5.16,235.84,pending,,,,,,,
