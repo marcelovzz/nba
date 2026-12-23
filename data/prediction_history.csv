@@ -339,9 +339,9 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910166,2026-12-21,San Antonio Spurs,Milwaukee Bucks,SAS,MIL,119.74,110.66,9.08,230.4,evaluated,118.0,103.0,15.0,221.0,5.92,-9.4,2026-12-22T17:28:06Z
 401910167,2026-12-21,Los Angeles Lakers,Indiana Pacers,LAL,IND,121.72,117.92,3.8,239.63,evaluated,109.0,108.0,1.0,217.0,-2.8,-22.63,2026-12-22T17:28:06Z
 401910168,2026-12-21,LA Clippers,Denver Nuggets,LAC,DEN,112.58,115.33,-2.75,227.9,evaluated,88.0,126.0,-38.0,214.0,-35.25,-13.9,2026-12-22T17:28:06Z
-401910169,2026-12-22,Washington Wizards,Toronto Raptors,WAS,TOR,112.45,113.1,-0.65,225.54,pending,,,,,,,
-401910170,2026-12-22,Oklahoma City Thunder,Detroit Pistons,OKC,DET,118.89,112.07,6.82,230.95,pending,,,,,,,
-401910171,2026-12-22,Golden State Warriors,Dallas Mavericks,GSW,DAL,117.13,118.08,-0.95,235.21,pending,,,,,,,
+401910169,2026-12-22,Washington Wizards,Toronto Raptors,WAS,TOR,112.45,113.1,-0.65,225.54,evaluated,109.0,102.0,7.0,211.0,7.65,-14.54,2026-12-23T17:08:30Z
+401910170,2026-12-22,Oklahoma City Thunder,Detroit Pistons,OKC,DET,118.89,112.07,6.82,230.95,evaluated,117.0,127.0,-10.0,244.0,-16.82,13.05,2026-12-23T17:08:30Z
+401910171,2026-12-22,Golden State Warriors,Dallas Mavericks,GSW,DAL,117.13,118.08,-0.95,235.21,evaluated,118.0,128.0,-10.0,246.0,-9.05,10.79,2026-12-23T17:08:30Z
 401910172,2026-12-23,Atlanta Hawks,Detroit Pistons,ATL,DET,117.84,111.78,6.05,229.62,pending,,,,,,,
 401910173,2026-12-23,Orlando Magic,Charlotte Hornets,ORL,CHA,112.03,106.04,5.99,218.07,pending,,,,,,,
 401910174,2026-12-23,Washington Wizards,Cleveland Cavaliers,WAS,CLE,113.68,118.34,-4.67,232.02,pending,,,,,,,
