@@ -1,9 +1,9 @@
 {
   "meta": {
     "k_factor": 0.06,
-    "updated_at": "2026-12-24T17:07:51Z",
+    "updated_at": "2026-12-25T17:09:13Z",
     "description": "Estado autocalibrado de Net Ratings NBA (Feedback Loop Elo/Bayesiano K=0.06)",
-    "last_calibrated_date": "2026-12-23"
+    "last_calibrated_date": "2026-12-24"
   },
   "teams": {
     "BOS": {
