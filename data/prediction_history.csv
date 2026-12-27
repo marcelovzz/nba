@@ -250,7 +250,7 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401937108,2026-12-10,Orlando Magic,Chicago Bulls,ORL,CHI,114.33,108.16,6.17,222.49,evaluated,101.0,106.0,-5.0,207.0,-11.17,-15.49,2026-12-11T03:09:34Z
 401937109,2026-12-10,Washington Wizards,Indiana Pacers,WAS,IND,112.91,122.98,-10.07,235.9,evaluated,106.0,105.0,1.0,211.0,11.07,-24.9,2026-12-11T03:09:34Z
 401938680,2026-12-10,Philadelphia 76ers,Detroit Pistons,PHI,DET,116.0,107.49,8.52,223.49,evaluated,93.0,110.0,-17.0,203.0,-25.52,-20.49,2026-12-11T03:09:34Z
-401937110,2026-12-10,Brooklyn Nets,New Orleans Pelicans,BKN,NOP,112.35,108.43,3.91,220.78,pending,,,,,,,
+401937110,2026-12-10,Brooklyn Nets,New Orleans Pelicans,BKN,NOP,112.35,108.43,3.91,220.78,evaluated,113.0,110.0,3.0,223.0,-0.91,2.22,2026-12-27T16:51:54Z
 401937111,2026-12-10,Miami Heat,Cleveland Cavaliers,MIA,CLE,115.89,114.03,1.86,229.91,evaluated,139.0,89.0,50.0,228.0,48.14,-1.91,2026-12-11T03:09:34Z
 401937112,2026-12-10,Milwaukee Bucks,Toronto Raptors,MIL,TOR,116.03,113.73,2.31,229.76,pending,,,,,,,
 401938765,2026-12-10,Dallas Mavericks,Portland Trail Blazers,DAL,POR,118.66,112.67,6.0,231.33,pending,,,,,,,
@@ -368,14 +368,14 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401909099,2026-12-25,Los Angeles Lakers,Philadelphia 76ers,LAL,PHI,120.31,110.1,10.21,230.41,evaluated,104.0,126.0,-22.0,230.0,-32.21,-0.41,2026-12-26T16:08:17Z
 401909100,2026-12-25,Minnesota Timberwolves,Oklahoma City Thunder,MIN,OKC,116.79,113.59,3.2,230.37,evaluated,107.0,114.0,-7.0,221.0,-10.2,-9.37,2026-12-26T16:08:17Z
 401909101,2026-12-25,Golden State Warriors,Denver Nuggets,GSW,DEN,115.29,119.72,-4.43,235.01,evaluated,108.0,116.0,-8.0,224.0,-3.57,-11.01,2026-12-26T18:35:08Z
-401910187,2026-12-26,Washington Wizards,Portland Trail Blazers,WAS,POR,109.58,113.65,-4.07,223.24,pending,,,,,,,
-401910188,2026-12-26,Atlanta Hawks,Charlotte Hornets,ATL,CHA,118.75,111.97,6.78,230.72,pending,,,,,,,
-401910189,2026-12-26,Utah Jazz,Indiana Pacers,UTA,IND,114.61,119.42,-4.81,234.03,pending,,,,,,,
+401910187,2026-12-26,Washington Wizards,Portland Trail Blazers,WAS,POR,109.58,113.65,-4.07,223.24,evaluated,123.0,113.0,10.0,236.0,14.07,12.76,2026-12-27T16:51:54Z
+401910188,2026-12-26,Atlanta Hawks,Charlotte Hornets,ATL,CHA,118.75,111.97,6.78,230.72,evaluated,107.0,111.0,-4.0,218.0,-10.78,-12.72,2026-12-27T16:51:54Z
+401910189,2026-12-26,Utah Jazz,Indiana Pacers,UTA,IND,114.61,119.42,-4.81,234.03,evaluated,114.0,118.0,-4.0,232.0,0.81,-2.03,2026-12-27T16:51:54Z
 401910190,2026-12-26,Brooklyn Nets,New Orleans Pelicans,BKN,NOP,112.89,107.97,4.92,220.85,pending,,,,,,,
-401910191,2026-12-26,Orlando Magic,Toronto Raptors,ORL,TOR,114.29,106.0,8.29,220.3,pending,,,,,,,
-401910192,2026-12-26,Chicago Bulls,Detroit Pistons,CHI,DET,116.84,110.31,6.53,227.15,pending,,,,,,,
-401910193,2026-12-26,Dallas Mavericks,Phoenix Suns,DAL,PHX,119.18,115.33,3.85,234.52,pending,,,,,,,
-401910194,2026-12-26,LA Clippers,Memphis Grizzlies,LAC,MEM,112.61,118.46,-5.85,231.07,pending,,,,,,,
+401910191,2026-12-26,Orlando Magic,Toronto Raptors,ORL,TOR,114.29,106.0,8.29,220.3,evaluated,94.0,84.0,10.0,178.0,1.71,-42.3,2026-12-27T16:51:54Z
+401910192,2026-12-26,Chicago Bulls,Detroit Pistons,CHI,DET,116.84,110.31,6.53,227.15,evaluated,106.0,115.0,-9.0,221.0,-15.53,-6.15,2026-12-27T16:51:54Z
+401910193,2026-12-26,Dallas Mavericks,Phoenix Suns,DAL,PHX,119.18,115.33,3.85,234.52,evaluated,117.0,109.0,8.0,226.0,4.15,-8.52,2026-12-27T16:51:54Z
+401910194,2026-12-26,LA Clippers,Memphis Grizzlies,LAC,MEM,112.61,118.46,-5.85,231.07,evaluated,100.0,122.0,-22.0,222.0,-16.15,-9.07,2026-12-27T16:51:54Z
 401910195,2026-12-27,Houston Rockets,Oklahoma City Thunder,HOU,OKC,120.78,111.77,9.01,232.56,pending,,,,,,,
 401910196,2026-12-27,Cleveland Cavaliers,Washington Wizards,CLE,WAS,120.89,110.98,9.91,231.87,pending,,,,,,,
 401910197,2026-12-27,Miami Heat,Charlotte Hornets,MIA,CHA,112.3,107.86,4.44,220.15,pending,,,,,,,
