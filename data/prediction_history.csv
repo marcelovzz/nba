@@ -371,7 +371,7 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910187,2026-12-26,Washington Wizards,Portland Trail Blazers,WAS,POR,109.58,113.65,-4.07,223.24,evaluated,123.0,113.0,10.0,236.0,14.07,12.76,2026-12-27T16:51:54Z
 401910188,2026-12-26,Atlanta Hawks,Charlotte Hornets,ATL,CHA,118.75,111.97,6.78,230.72,evaluated,107.0,111.0,-4.0,218.0,-10.78,-12.72,2026-12-27T16:51:54Z
 401910189,2026-12-26,Utah Jazz,Indiana Pacers,UTA,IND,114.61,119.42,-4.81,234.03,evaluated,114.0,118.0,-4.0,232.0,0.81,-2.03,2026-12-27T16:51:54Z
-401910190,2026-12-26,Brooklyn Nets,New Orleans Pelicans,BKN,NOP,112.89,107.97,4.92,220.85,pending,,,,,,,
+401910190,2026-12-26,Brooklyn Nets,New Orleans Pelicans,BKN,NOP,112.89,107.97,4.92,220.85,evaluated,113.0,110.0,3.0,223.0,-1.92,2.15,2026-12-27T21:49:35Z
 401910191,2026-12-26,Orlando Magic,Toronto Raptors,ORL,TOR,114.29,106.0,8.29,220.3,evaluated,94.0,84.0,10.0,178.0,1.71,-42.3,2026-12-27T16:51:54Z
 401910192,2026-12-26,Chicago Bulls,Detroit Pistons,CHI,DET,116.84,110.31,6.53,227.15,evaluated,106.0,115.0,-9.0,221.0,-15.53,-6.15,2026-12-27T16:51:54Z
 401910193,2026-12-26,Dallas Mavericks,Phoenix Suns,DAL,PHX,119.18,115.33,3.85,234.52,evaluated,117.0,109.0,8.0,226.0,4.15,-8.52,2026-12-27T16:51:54Z
