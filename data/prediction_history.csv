@@ -388,3 +388,7 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910204,2026-12-27,Golden State Warriors,Minnesota Timberwolves,GSW,MIN,112.83,114.36,-1.54,227.19,pending,,,,,,,
 401910205,2026-12-27,LA Clippers,Philadelphia 76ers,LAC,PHI,112.13,111.76,0.37,223.89,pending,,,,,,,
 401910206,2026-12-27,Los Angeles Lakers,Memphis Grizzlies,LAL,MEM,118.43,118.69,-0.26,237.12,pending,,,,,,,
+401910207,2026-12-28,Toronto Raptors,New Orleans Pelicans,TOR,NOP,113.67,110.38,3.29,224.04,pending,,,,,,,
+401910208,2026-12-28,Boston Celtics,Cleveland Cavaliers,BOS,CLE,124.51,115.13,9.38,239.64,pending,,,,,,,
+401910209,2026-12-28,Phoenix Suns,Golden State Warriors,PHX,GSW,119.4,113.39,6.01,232.79,pending,,,,,,,
+401910210,2026-12-28,Denver Nuggets,Minnesota Timberwolves,DEN,MIN,116.33,110.42,5.91,226.75,pending,,,,,,,
