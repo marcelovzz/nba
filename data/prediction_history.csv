@@ -388,10 +388,10 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910204,2026-12-27,Golden State Warriors,Minnesota Timberwolves,GSW,MIN,112.83,114.36,-1.54,227.19,evaluated,105.0,104.0,1.0,209.0,2.54,-18.19,2026-12-28T20:41:44Z
 401910205,2026-12-27,LA Clippers,Philadelphia 76ers,LAC,PHI,112.13,111.76,0.37,223.89,evaluated,117.0,119.0,-2.0,236.0,-2.37,12.11,2026-12-28T20:41:44Z
 401910206,2026-12-27,Los Angeles Lakers,Memphis Grizzlies,LAL,MEM,118.43,118.69,-0.26,237.12,evaluated,110.0,98.0,12.0,208.0,12.26,-29.12,2026-12-28T20:41:44Z
-401910207,2026-12-28,Toronto Raptors,New Orleans Pelicans,TOR,NOP,113.67,110.38,3.29,224.04,pending,,,,,,,
-401910208,2026-12-28,Boston Celtics,Cleveland Cavaliers,BOS,CLE,124.51,115.13,9.38,239.64,pending,,,,,,,
-401910209,2026-12-28,Phoenix Suns,Golden State Warriors,PHX,GSW,119.4,113.39,6.01,232.79,pending,,,,,,,
-401910210,2026-12-28,Denver Nuggets,Minnesota Timberwolves,DEN,MIN,116.33,110.42,5.91,226.75,pending,,,,,,,
+401910207,2026-12-28,Toronto Raptors,New Orleans Pelicans,TOR,NOP,113.67,110.38,3.29,224.04,evaluated,108.0,95.0,13.0,203.0,9.71,-21.04,2026-12-29T17:49:14Z
+401910208,2026-12-28,Boston Celtics,Cleveland Cavaliers,BOS,CLE,124.51,115.13,9.38,239.64,evaluated,134.0,120.0,14.0,254.0,4.62,14.36,2026-12-29T17:49:14Z
+401910209,2026-12-28,Phoenix Suns,Golden State Warriors,PHX,GSW,119.4,113.39,6.01,232.79,evaluated,110.0,107.0,3.0,217.0,-3.01,-15.79,2026-12-29T17:49:14Z
+401910210,2026-12-28,Denver Nuggets,Minnesota Timberwolves,DEN,MIN,116.33,110.42,5.91,226.75,evaluated,101.0,113.0,-12.0,214.0,-17.91,-12.75,2026-12-29T17:49:14Z
 401910211,2026-12-29,Atlanta Hawks,Chicago Bulls,ATL,CHI,118.64,116.51,2.13,235.15,pending,,,,,,,
 401910212,2026-12-29,Charlotte Hornets,Orlando Magic,CHA,ORL,109.66,108.77,0.89,218.43,pending,,,,,,,
 401910213,2026-12-29,Indiana Pacers,LA Clippers,IND,LAC,121.95,110.14,11.81,232.09,pending,,,,,,,
