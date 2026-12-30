@@ -239,7 +239,7 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401937105,2026-12-07,Chicago Bulls,Brooklyn Nets,CHI,BKN,115.64,108.28,7.35,223.92,evaluated,91.0,118.0,-27.0,209.0,-34.35,-14.92,2026-12-08T21:50:33Z
 401937106,2026-12-07,New Orleans Pelicans,Golden State Warriors,NOP,GSW,111.82,113.51,-1.69,225.33,evaluated,119.0,120.0,-1.0,239.0,0.69,13.67,2026-12-08T21:50:33Z
 401937079,2026-12-08,Atlanta Hawks,Boston Celtics,ATL,BOS,118.82,121.04,-2.22,239.86,pending,,,,,,,
-401937080,2026-12-08,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,118.46,117.17,1.29,235.63,pending,,,,,,,
+401937080,2026-12-08,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,118.46,117.17,1.29,235.63,evaluated,104.0,123.0,-19.0,227.0,-20.29,-8.63,2026-12-30T17:32:18Z
 20261209_DET_BOS,2026-12-09,Boston Celtics,Detroit Pistons,BOS,DET,121.72,107.96,13.76,229.68,evaluated,118.0,115.0,3.0,233.0,-10.76,3.32,2026-12-21T23:33:55Z
 20261209_NYK_MIA,2026-12-09,Miami Heat,New York Knicks,MIA,NYK,112.34,111.84,0.5,224.17,pending,,,,,,,
 20261209_DAL_DEN,2026-12-09,Denver Nuggets,Dallas Mavericks,DEN,DAL,119.75,116.88,2.86,236.63,pending,,,,,,,
@@ -392,15 +392,15 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910208,2026-12-28,Boston Celtics,Cleveland Cavaliers,BOS,CLE,124.51,115.13,9.38,239.64,evaluated,134.0,120.0,14.0,254.0,4.62,14.36,2026-12-29T17:49:14Z
 401910209,2026-12-28,Phoenix Suns,Golden State Warriors,PHX,GSW,119.4,113.39,6.01,232.79,evaluated,110.0,107.0,3.0,217.0,-3.01,-15.79,2026-12-29T17:49:14Z
 401910210,2026-12-28,Denver Nuggets,Minnesota Timberwolves,DEN,MIN,116.33,110.42,5.91,226.75,evaluated,101.0,113.0,-12.0,214.0,-17.91,-12.75,2026-12-29T17:49:14Z
-401910211,2026-12-29,Atlanta Hawks,Chicago Bulls,ATL,CHI,118.64,116.51,2.13,235.15,pending,,,,,,,
-401910212,2026-12-29,Charlotte Hornets,Orlando Magic,CHA,ORL,109.66,108.77,0.89,218.43,pending,,,,,,,
-401910213,2026-12-29,Indiana Pacers,LA Clippers,IND,LAC,121.95,110.14,11.81,232.09,pending,,,,,,,
-401910214,2026-12-29,Dallas Mavericks,Miami Heat,DAL,MIA,116.54,110.26,6.28,226.8,pending,,,,,,,
+401910211,2026-12-29,Atlanta Hawks,Chicago Bulls,ATL,CHI,118.64,116.51,2.13,235.15,evaluated,112.0,111.0,1.0,223.0,-1.13,-12.15,2026-12-30T17:32:18Z
+401910212,2026-12-29,Charlotte Hornets,Orlando Magic,CHA,ORL,109.66,108.77,0.89,218.43,evaluated,102.0,79.0,23.0,181.0,22.11,-37.43,2026-12-30T17:32:18Z
+401910213,2026-12-29,Indiana Pacers,LA Clippers,IND,LAC,121.95,110.14,11.81,232.09,evaluated,120.0,118.0,2.0,238.0,-9.81,5.91,2026-12-30T17:32:18Z
+401910214,2026-12-29,Dallas Mavericks,Miami Heat,DAL,MIA,116.54,110.26,6.28,226.8,evaluated,115.0,99.0,16.0,214.0,9.72,-12.8,2026-12-30T17:32:18Z
 401910215,2026-12-29,Memphis Grizzlies,San Antonio Spurs,MEM,SAS,118.56,117.88,0.68,236.43,pending,,,,,,,
-401910216,2026-12-29,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,124.22,111.93,12.29,236.14,pending,,,,,,,
-401910217,2026-12-29,Portland Trail Blazers,Brooklyn Nets,POR,BKN,112.83,107.42,5.41,220.25,pending,,,,,,,
-401910218,2026-12-29,Sacramento Kings,Philadelphia 76ers,SAC,PHI,113.22,116.85,-3.62,230.07,pending,,,,,,,
-401910219,2026-12-29,Los Angeles Lakers,Houston Rockets,LAL,HOU,116.97,116.57,0.4,233.54,pending,,,,,,,
+401910216,2026-12-29,Oklahoma City Thunder,Milwaukee Bucks,OKC,MIL,124.22,111.93,12.29,236.14,evaluated,116.0,104.0,12.0,220.0,-0.29,-16.14,2026-12-30T17:32:18Z
+401910217,2026-12-29,Portland Trail Blazers,Brooklyn Nets,POR,BKN,112.83,107.42,5.41,220.25,evaluated,132.0,118.0,14.0,250.0,8.59,29.75,2026-12-30T17:32:18Z
+401910218,2026-12-29,Sacramento Kings,Philadelphia 76ers,SAC,PHI,113.22,116.85,-3.62,230.07,evaluated,85.0,128.0,-43.0,213.0,-39.38,-17.07,2026-12-30T17:32:18Z
+401910219,2026-12-29,Los Angeles Lakers,Houston Rockets,LAL,HOU,116.97,116.57,0.4,233.54,evaluated,131.0,113.0,18.0,244.0,17.6,10.46,2026-12-30T17:32:18Z
 401910220,2026-12-30,Detroit Pistons,New Orleans Pelicans,DET,NOP,114.59,107.08,7.51,221.67,pending,,,,,,,
 401910221,2026-12-30,Toronto Raptors,Washington Wizards,TOR,WAS,114.45,110.51,3.93,224.96,pending,,,,,,,
 401910222,2026-12-30,Chicago Bulls,Boston Celtics,CHI,BOS,115.62,120.92,-5.3,236.55,pending,,,,,,,
