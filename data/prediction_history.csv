@@ -416,12 +416,12 @@ game_id,date,home_team,away_team,home_abbr,away_abbr,projected_home_pts,projecte
 401910232,2026-12-31,New Orleans Pelicans,Los Angeles Lakers,NOP,LAL,111.26,118.65,-7.4,229.91,evaluated,111.0,116.0,-5.0,227.0,2.4,-2.91,2027-01-01T18:00:24Z
 401910233,2026-12-31,Oklahoma City Thunder,Miami Heat,OKC,MIA,118.4,111.07,7.32,229.47,evaluated,114.0,109.0,5.0,223.0,-2.32,-6.47,2027-01-01T18:00:24Z
 401910234,2026-12-31,Phoenix Suns,New York Knicks,PHX,NYK,116.58,114.29,2.29,230.87,evaluated,121.0,102.0,19.0,223.0,16.71,-7.87,2027-01-01T18:00:24Z
-401910235,2027-01-01,Washington Wizards,San Antonio Spurs,WAS,SAS,108.93,120.73,-11.8,229.66,pending,,,,,,,
-401910236,2027-01-01,Detroit Pistons,Orlando Magic,DET,ORL,110.13,107.56,2.56,217.69,pending,,,,,,,
-401910237,2027-01-01,Toronto Raptors,LA Clippers,TOR,LAC,113.57,110.79,2.78,224.36,pending,,,,,,,
-401910238,2027-01-01,Milwaukee Bucks,Philadelphia 76ers,MIL,PHI,112.19,117.28,-5.08,229.47,pending,,,,,,,
-401910239,2027-01-01,Houston Rockets,Dallas Mavericks,HOU,DAL,118.12,114.97,3.15,233.09,pending,,,,,,,
-401910240,2027-01-01,Utah Jazz,Boston Celtics,UTA,BOS,112.59,120.91,-8.32,233.5,pending,,,,,,,
+401910235,2027-01-01,Washington Wizards,San Antonio Spurs,WAS,SAS,108.93,120.73,-11.8,229.66,evaluated,101.0,120.0,-19.0,221.0,-7.2,-8.66,2027-01-02T16:50:39Z
+401910236,2027-01-01,Detroit Pistons,Orlando Magic,DET,ORL,110.13,107.56,2.56,217.69,evaluated,119.0,104.0,15.0,223.0,12.44,5.31,2027-01-02T16:50:39Z
+401910237,2027-01-01,Toronto Raptors,LA Clippers,TOR,LAC,113.57,110.79,2.78,224.36,evaluated,130.0,95.0,35.0,225.0,32.22,0.64,2027-01-02T16:50:39Z
+401910238,2027-01-01,Milwaukee Bucks,Philadelphia 76ers,MIL,PHI,112.19,117.28,-5.08,229.47,evaluated,101.0,113.0,-12.0,214.0,-6.92,-15.47,2027-01-02T16:50:39Z
+401910239,2027-01-01,Houston Rockets,Dallas Mavericks,HOU,DAL,118.12,114.97,3.15,233.09,evaluated,104.0,114.0,-10.0,218.0,-13.15,-15.09,2027-01-02T16:50:39Z
+401910240,2027-01-01,Utah Jazz,Boston Celtics,UTA,BOS,112.59,120.91,-8.32,233.5,evaluated,107.0,121.0,-14.0,228.0,-5.68,-5.5,2027-01-02T16:50:39Z
 401910241,2027-01-02,Charlotte Hornets,Cleveland Cavaliers,CHA,CLE,115.62,115.44,0.18,231.06,pending,,,,,,,
 401910242,2027-01-02,Denver Nuggets,New York Knicks,DEN,NYK,119.33,111.72,7.61,231.05,pending,,,,,,,
 401910243,2027-01-02,Indiana Pacers,Minnesota Timberwolves,IND,MIN,116.37,114.28,2.09,230.64,pending,,,,,,,
